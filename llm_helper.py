@@ -6,7 +6,9 @@ import os
 load_dotenv()
 
 # Create Gemini client
-client = genai.Client(api_key=os.getenv("AIzaSyD_lLSI3PpXd_3GnrgJ-1jpDK1j7BaS-PI"))
+client = genai.Client(
+    api_key=os.environ["GOOGLE_API_KEY"]
+)
 
 
 def generate_sql(user_question):
